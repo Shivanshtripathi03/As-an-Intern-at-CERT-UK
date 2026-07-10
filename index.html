@@ -4,24 +4,53 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Shivansh Tripathi | Cybersecurity Blog</title>
-    <meta name="description" content="Personal blog of Shivansh Tripathi sharing insights on cybersecurity, internships, and technology.">
+    <meta name="description" content="Personal blog of Shivansh Tripathi — insights on cybersecurity, internships, and technology.">
     <link rel="stylesheet" href="index.css">
 </head>
 <body>
-    <div class="container">
-        <header>
-            <h1>Shivansh's Cyber Log</h1>
-            <p>Insights, experiences, and thoughts on cybersecurity and technology.</p>
-        </header>
 
-        <main>
-            <article class="card" style="animation-delay: 0.1s;">
-                <h2 class="card-title"><a href="cert-internship.html">My Cyber Security Internship at CERT Uttarakhand</a></h2>
-                <div class="card-date">July 10, 2026 • 5 min read</div>
-                <p>A deep dive into Enterprise Security & Smart City Infrastructure. Discover my hands-on experience with VAPT, enterprise security stacks like Trend Micro and Splunk, threat intelligence with CloudSEK, and an exclusive look into a Tier 3 Data Centre and the ICCC.</p>
-                <a href="cert-internship.html" class="read-more">Read the full story →</a>
-            </article>
-        </main>
+    <!-- Animated Particle Background -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Aurora Gradient Blobs -->
+    <div class="aurora">
+        <div class="aurora-blob"></div>
+        <div class="aurora-blob"></div>
+        <div class="aurora-blob"></div>
+        <div class="aurora-blob"></div>
     </div>
+
+    <!-- Cursor Spotlight -->
+    <div class="cursor-spotlight"></div>
+
+    <!-- Main Content -->
+    <div class="content-wrapper">
+        <div class="container">
+            <header class="article-header reveal">
+                <h1>Shivansh's Cyber Log</h1>
+                <p class="subtitle">Insights, experiences, and thoughts on cybersecurity and technology.</p>
+            </header>
+
+            <main>
+                <article class="home-card reveal">
+                    <h2 class="home-card-title"><a href="cert-internship.html">My Cyber Security Internship at CERT Uttarakhand</a></h2>
+                    <div class="home-card-date">July 10, 2026 &bull; 15 min read</div>
+                    <p>A deep dive into Enterprise Security & Smart City Infrastructure. Discover my hands-on experience with VAPT using Burp Suite, Nmap & Metasploit, enterprise security stacks including Trend Micro & Splunk, threat intelligence with CloudSEK's xVigil & bVigil, zero-trust architecture with Zscaler, and an exclusive look into ICCC Uttarakhand and a Tier 3 Data Centre.</p>
+                    <div class="tool-badges">
+                        <span class="badge badge-blue">Burp Suite</span>
+                        <span class="badge badge-purple">Metasploit</span>
+                        <span class="badge badge-cyan">Wireshark</span>
+                        <span class="badge badge-pink">CloudSEK</span>
+                        <span class="badge badge-green">Zscaler</span>
+                        <span class="badge badge-blue">Splunk</span>
+                        <span class="badge badge-purple">Nessus</span>
+                    </div>
+                    <a href="cert-internship.html" class="read-more">Read the full story →</a>
+                </article>
+            </main>
+        </div>
+    </div>
+
+    <script src="effects.js"></script>
 </body>
 </html>
