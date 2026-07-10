@@ -54,10 +54,67 @@
             <p>Two of the most fascinating technologies I observed and learned about were CloudSEK and Zscaler.</p>
             
             <h3>Digital Risk Monitoring with CloudSEK</h3>
-            <p>I was introduced to state-level Cyber Crisis Management Practices (CCMP) and got to see <strong>CloudSEK</strong> in action. I explored its <strong>bVigil</strong> and <strong>xVigil</strong> modules, witnessing firsthand how the platform monitors the dark web for digital risks. It was fascinating to see how the system tracks data breaches, retrieves compromised passwords, and provides actionable threat intelligence to preemptively secure assets.</p>
+            <p>I was introduced to state-level <strong>Cyber Crisis Management Practices (CCMP)</strong> and got to see <strong>CloudSEK</strong> in action. I explored its two primary modules in depth:</p>
 
-            <h3>Securing the Perimeter with Zscaler ZTNA</h3>
-            <p>The traditional network perimeter is dead. To understand modern access controls, I gained practical exposure to <strong>Zscaler ZTNA (Zero Trust Network Access)</strong>. I learned how zero-trust principles are implemented to ensure secure remote connectivity, strictly authenticating and authorizing every user and device before granting access to enterprise applications.</p>
+            <h4>xVigil — External Threat Intelligence</h4>
+            <p><strong>xVigil</strong> is CloudSEK's flagship digital risk monitoring platform. I observed how it continuously scans the surface, deep, and dark web for threats targeting an organization. Key features include:</p>
+            <ul>
+                <li><strong>Dark Web Monitoring:</strong> Detects compromised credentials, leaked databases, and stolen data being sold or shared on dark web forums and marketplaces.</li>
+                <li><strong>Compromised Password Detection:</strong> Identifies leaked or breached employee/user credentials and alerts the organization in real-time.</li>
+                <li><strong>Brand Monitoring & Impersonation Detection:</strong> Finds fake domains, phishing pages, and social media impersonations targeting the organization's brand.</li>
+                <li><strong>Data Leak Detection:</strong> Monitors for sensitive documents, source code, or confidential files leaked on platforms like GitHub, Pastebin, or Telegram.</li>
+                <li><strong>Threat Actor Profiling:</strong> Tracks threat actors, their tactics, techniques, and procedures (TTPs) relevant to the organization.</li>
+                <li><strong>Attack Surface Monitoring:</strong> Continuously discovers exposed assets, subdomains, and services that could be exploited.</li>
+                <li><strong>Automated Takedowns:</strong> Initiates takedown requests for malicious domains, phishing sites, and fake apps.</li>
+                <li><strong>Contextual Threat Intelligence:</strong> Provides actionable intelligence with risk scores, severity levels, and remediation guidance.</li>
+            </ul>
+
+            <h4>bVigil — Mobile App Security</h4>
+            <p><strong>bVigil</strong> focuses on mobile application security intelligence. Its key capabilities include:</p>
+            <ul>
+                <li><strong>Mobile App Risk Scoring:</strong> Assigns security risk scores to mobile applications based on permissions, vulnerabilities, and behaviors.</li>
+                <li><strong>Third-Party Library Analysis:</strong> Detects risky or vulnerable third-party SDKs and libraries embedded in apps.</li>
+                <li><strong>Permission Analysis:</strong> Identifies over-privileged apps requesting unnecessary or dangerous permissions.</li>
+                <li><strong>Hardcoded Secret Detection:</strong> Finds API keys, tokens, and credentials hardcoded in mobile applications.</li>
+                <li><strong>Malware & Spyware Detection:</strong> Identifies malicious behavior patterns in apps, including data exfiltration and unauthorized tracking.</li>
+            </ul>
+
+            <h3>Securing the Perimeter with Zscaler</h3>
+            <p>The traditional network perimeter is dead. I gained comprehensive, practical exposure to the <strong>Zscaler</strong> platform and its Zero Trust architecture. Here's everything I learned:</p>
+
+            <h4>Zscaler ZTNA (Zero Trust Network Access)</h4>
+            <p>Unlike traditional VPNs that grant broad network access, Zscaler ZTNA operates on the principle of <em>"never trust, always verify."</em> Key aspects include:</p>
+            <ul>
+                <li><strong>Identity-Based Access:</strong> Every user and device is authenticated and authorized before being granted access to any application — no implicit trust based on network location.</li>
+                <li><strong>Inside-Out Connectivity:</strong> Applications are never exposed to the internet. Instead, the Zscaler connector creates outbound-only tunnels, making apps invisible to attackers.</li>
+                <li><strong>Micro-Segmentation:</strong> Users are connected directly to specific applications, not the network. This prevents lateral movement even if one account is compromised.</li>
+                <li><strong>Secure Remote Connectivity:</strong> Enables employees to securely access internal applications from anywhere without traditional VPN overhead or security risks.</li>
+            </ul>
+
+            <h4>Zscaler Internet Access (ZIA)</h4>
+            <ul>
+                <li><strong>Secure Web Gateway (SWG):</strong> Inspects all internet-bound traffic for malware, phishing, and policy violations.</li>
+                <li><strong>Cloud Firewall:</strong> Provides next-gen firewall capabilities for all ports and protocols across all users.</li>
+                <li><strong>SSL/TLS Inspection:</strong> Decrypts and inspects encrypted traffic at scale to detect hidden threats.</li>
+                <li><strong>URL Filtering & DNS Security:</strong> Blocks access to malicious or policy-violating websites and prevents DNS-based attacks.</li>
+                <li><strong>Data Loss Prevention (DLP):</strong> Monitors and prevents sensitive data from leaving the organization.</li>
+                <li><strong>Cloud Application Visibility:</strong> Provides granular visibility into SaaS and cloud application usage (Shadow IT discovery).</li>
+            </ul>
+
+            <h4>Zscaler Private Access (ZPA)</h4>
+            <ul>
+                <li><strong>Application Segmentation:</strong> Isolates application access on a per-user, per-application basis.</li>
+                <li><strong>App Connectors:</strong> Lightweight software deployed near applications that broker secure connections without requiring inbound firewall rules.</li>
+                <li><strong>Browser Access:</strong> Enables clientless access to web applications through the browser without requiring an agent on the device.</li>
+            </ul>
+
+            <h4>Zero Trust Architecture Principles</h4>
+            <ul>
+                <li><strong>Least Privilege Access:</strong> Users get access only to the specific resources they need — nothing more.</li>
+                <li><strong>Continuous Verification:</strong> User trust is continuously re-evaluated based on context (device posture, location, behavior).</li>
+                <li><strong>Assume Breach:</strong> The architecture is designed to minimize blast radius and contain threats, assuming that breaches will occur.</li>
+                <li><strong>Direct-to-Cloud Architecture:</strong> All traffic is routed through Zscaler's global cloud, eliminating backhauling and improving performance.</li>
+            </ul>
 
             <h2>Inside the Core: Tier 3 Data Centre Visit</h2>
             <p>A major highlight of the internship was visiting a newly established <strong>Tier 3 Data Centre</strong>. Seeing the physical infrastructure that houses and processes critical government data was a stark reminder of the physical security and redundancy required to keep the digital world running smoothly.</p>
